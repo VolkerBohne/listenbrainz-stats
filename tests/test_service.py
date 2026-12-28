@@ -166,6 +166,15 @@ def test_listens_per_year_uses_live_total():
     assert stats.listens_per_year == 4285  # ceil(77113 / 18)
 
 
+def test_listens_per_year_ignores_years_without_listens():
+    payload = year_payload({2010: 10, 2011: 0, 2012: None, 2013: 10}, until=utc(2013, 6, 1))
+
+    stats = collect_stats(client(total=21, all_time=payload), cache=StatsCache(), now=NOW)
+
+    assert stats.years == {2010: 10, 2011: 0, 2012: None, 2013: 10}
+    assert stats.listens_per_year == 11  # ceil(21 / 2): 2011 and 2012 do not count
+
+
 def test_new_year_reads_previous_year_from_same_response():
     stats = collect_stats(client(), cache=StatsCache(), now=utc(2027, 1, 3))
 

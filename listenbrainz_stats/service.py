@@ -112,7 +112,8 @@ def collect_stats(
     # Yearly totals.
     year_activity = _activity(client, cache, "all_time", now, all_time_max_age, refresh)
     years = year_activity.year_counts() if year_activity else {}
-    years_with_value = sum(1 for value in years.values() if value is not None)
+    # Like listenbrainz.org: only years with listens count, rounded up.
+    active_years = sum(1 for value in years.values() if value)
 
     return ListenStats(
         username=client.username,
@@ -121,7 +122,7 @@ def collect_stats(
         months=months,
         year_listens=sum(known_months) if known_months else None,
         years=years,
-        listens_per_year=math.ceil(total / years_with_value) if years_with_value else None,
+        listens_per_year=math.ceil(total / active_years) if active_years else None,
         months_until=month_activity.until if month_activity else None,
         months_updated=month_activity.updated if month_activity else None,
         years_until=year_activity.until if year_activity else None,
