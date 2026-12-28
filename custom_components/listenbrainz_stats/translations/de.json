@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ListenBrainz Stats",
+        "description": "Zeigt deine ListenBrainz-Listens pro Monat des laufenden Jahres und pro Jahr. Es genügt der Benutzername; ein Token ist optional.",
+        "data": {
+          "username": "Benutzername",
+          "token": "Token (optional)"
+        },
+        "data_description": {
+          "username": "Dein ListenBrainz-Benutzername.",
+          "token": "Dein User-Token von https://listenbrainz.org/settings/. Bringt nur höhere Rate-Limits."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiger Token.",
+      "token_user_mismatch": "Der Token gehört zu einem anderen ListenBrainz-Benutzer.",
+      "user_not_found": "ListenBrainz-Benutzer nicht gefunden.",
+      "cannot_connect": "ListenBrainz ist nicht erreichbar.",
+      "unknown": "Unerwarteter Fehler."
+    },
+    "abort": {
+      "already_configured": "Dieser ListenBrainz-Benutzer ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ListenBrainz Stats",
+        "data": {
+          "scan_interval": "Aktualisierungsintervall (Minuten)",
+          "token": "Token (optional)"
+        },
+        "data_description": {
+          "scan_interval": "60 bis 1440 Minuten. Eine Aktualisierung kostet meist eine ListenBrainz-Abfrage, höchstens drei.",
+          "token": "Leer lassen, um ohne Token abzufragen."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiger Token.",
+      "token_user_mismatch": "Der Token gehört zu einem anderen ListenBrainz-Benutzer.",
+      "cannot_connect": "ListenBrainz ist nicht erreichbar.",
+      "unknown": "Unerwarteter Fehler."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total_listens": {
+        "name": "Listens gesamt"
+      },
+      "year_listens": {
+        "name": "Listens dieses Jahr"
+      },
+      "listens_per_year": {
+        "name": "Listens pro Jahr"
+      },
+      "month_01": {
+        "name": "Listens Januar"
+      },
+      "month_02": {
+        "name": "Listens Februar"
+      },
+      "month_03": {
+        "name": "Listens März"
+      },
+      "month_04": {
+        "name": "Listens April"
+      },
+      "month_05": {
+        "name": "Listens Mai"
+      },
+      "month_06": {
+        "name": "Listens Juni"
+      },
+      "month_07": {
+        "name": "Listens Juli"
+      },
+      "month_08": {
+        "name": "Listens August"
+      },
+      "month_09": {
+        "name": "Listens September"
+      },
+      "month_10": {
+        "name": "Listens Oktober"
+      },
+      "month_11": {
+        "name": "Listens November"
+      },
+      "month_12": {
+        "name": "Listens Dezember"
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ListenBrainz Stats",
+        "description": "Shows your ListenBrainz listens per month of the current year and per year. The user name is enough; a token is optional.",
+        "data": {
+          "username": "User name",
+          "token": "Token (optional)"
+        },
+        "data_description": {
+          "username": "Your ListenBrainz user name.",
+          "token": "Your user token from https://listenbrainz.org/settings/. Only raises rate limits."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid token.",
+      "token_user_mismatch": "The token belongs to another ListenBrainz user.",
+      "user_not_found": "ListenBrainz user not found.",
+      "cannot_connect": "Could not reach ListenBrainz.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This ListenBrainz user is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ListenBrainz Stats",
+        "data": {
+          "scan_interval": "Update interval (minutes)",
+          "token": "Token (optional)"
+        },
+        "data_description": {
+          "scan_interval": "60 to 1440 minutes. An update usually costs one ListenBrainz request, at most three.",
+          "token": "Leave empty to query without a token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid token.",
+      "token_user_mismatch": "The token belongs to another ListenBrainz user.",
+      "cannot_connect": "Could not reach ListenBrainz.",
+      "unknown": "Unexpected error."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total_listens": {
+        "name": "Listens all time"
+      },
+      "year_listens": {
+        "name": "Listens this year"
+      },
+      "listens_per_year": {
+        "name": "Listens per year"
+      },
+      "month_01": {
+        "name": "Listens January"
+      },
+      "month_02": {
+        "name": "Listens February"
+      },
+      "month_03": {
+        "name": "Listens March"
+      },
+      "month_04": {
+        "name": "Listens April"
+      },
+      "month_05": {
+        "name": "Listens May"
+      },
+      "month_06": {
+        "name": "Listens June"
+      },
+      "month_07": {
+        "name": "Listens July"
+      },
+      "month_08": {
+        "name": "Listens August"
+      },
+      "month_09": {
+        "name": "Listens September"
+      },
+      "month_10": {
+        "name": "Listens October"
+      },
+      "month_11": {
+        "name": "Listens November"
+      },
+      "month_12": {
+        "name": "Listens December"
+      }
+    }
+  }
+}
