@@ -1,6 +1,6 @@
 from datetime import timedelta
 
-from conftest import SCREENSHOT_TOTAL, SCREENSHOT_YEARS, FakeClient, month_payload, utc, year_payload
+from helpers import SCREENSHOT_TOTAL, SCREENSHOT_YEARS, FakeClient, month_payload, utc, year_payload
 from listenbrainz_stats.activity import ListeningActivity
 from listenbrainz_stats.cache import StatsCache
 from listenbrainz_stats.service import collect_stats

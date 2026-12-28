@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from conftest import SCREENSHOT_YEARS, FakeClient, month_payload, utc, year_payload
+from helpers import SCREENSHOT_YEARS, FakeClient, month_payload, utc, year_payload
 from listenbrainz_stats import cli
 from listenbrainz_stats.api import ListenBrainzError
 

@@ -1,6 +1,6 @@
-from datetime import datetime, timezone
+"""Payload builders and fakes shared by the library and Home Assistant tests."""
 
-import pytest
+from datetime import datetime, timezone
 
 from listenbrainz_stats.activity import ListeningActivity
 
@@ -89,8 +89,3 @@ class FakeClient:
         self.requests.append(range_)
         payload = self.payloads[range_]
         return None if payload is None else ListeningActivity.from_payload(payload)
-
-
-@pytest.fixture
-def fake_client():
-    return FakeClient

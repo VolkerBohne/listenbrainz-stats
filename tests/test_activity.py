@@ -1,6 +1,6 @@
 import pytest
 
-from conftest import SCREENSHOT_YEARS, month_payload, ts, utc, year_payload
+from helpers import SCREENSHOT_YEARS, month_payload, ts, utc, year_payload
 from listenbrainz_stats.activity import ListeningActivity
 from listenbrainz_stats.api import ListenBrainzError
 
