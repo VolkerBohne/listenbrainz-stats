@@ -9,7 +9,10 @@ It is a port of [lastfm-stats](https://github.com/VolkerBohne/lastfm-stats)
 and is built to send as few requests to ListenBrainz as possible: usually one
 per update.
 
-![Listening Activity on listenbrainz.org, the model for the all-time chart](docs/listenbrainz-alltime.png)
+![The dashboard in Home Assistant, with demo data](docs/home-assistant-dashboard.png)
+
+The all-time chart is modelled on *Listening Activity* on listenbrainz.org
+([reference](docs/listenbrainz-alltime.png)).
 
 ## Home Assistant
 
