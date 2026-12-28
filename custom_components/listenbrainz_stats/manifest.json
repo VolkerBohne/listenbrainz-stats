@@ -1,0 +1,14 @@
+{
+  "domain": "listenbrainz_stats",
+  "name": "ListenBrainz Stats",
+  "codeowners": ["@VolkerBohne"],
+  "config_flow": true,
+  "documentation": "https://github.com/VolkerBohne/listenbrainz-stats#home-assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/VolkerBohne/listenbrainz-stats/issues",
+  "requirements": [
+    "listenbrainz-stats @ https://github.com/VolkerBohne/listenbrainz-stats/archive/refs/tags/v0.1.0.zip"
+  ],
+  "version": "0.1.0"
+}
